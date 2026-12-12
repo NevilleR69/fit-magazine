@@ -1,0 +1,9 @@
+---
+layout: null
+---
+{%- assign covers = site.static_files | where_exp: "file", "file.path contains '/cover'" -%}
+[
+{%- for file in covers -%}
+  {{ file.path | remove_first: "/" | jsonify }}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]
