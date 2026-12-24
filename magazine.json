@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "issues": [
+    {
+      "cover": "cover.jpg",
+      "pages": [],
+      "enabled": true
+    },
+    {
+      "cover": "cover-2.jpeg",
+      "pages": [],
+      "enabled": true
+    },
+    {
+      "cover": "cover-3.jpg",
+      "pages": [],
+      "enabled": true
+    }
+  ]
+}
