@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "issues": [
+    {
+      "cover": "cover.jpg",
+      "pages": [],
+      "enabled": false
+    },
+    {
+      "cover": "cover-2.jpeg",
+      "pages": [],
+      "enabled": false
+    },
+    {
+      "cover": "cover-3.jpg",
+      "pages": [],
+      "enabled": false
+    },
+    {
+      "issue": 7,
+      "date": "2026-12-28",
+      "title": "HOLD STRONG: Five Holds, No Hype",
+      "cover": "fit_issue_07_2026-12-28_hold_strong_00_cover.jpg",
+      "pages": [
+        "fit_issue_07_2026-12-28_hold_strong_01_research.jpg",
+        "fit_issue_07_2026-12-28_hold_strong_02_dead_hang.jpg",
+        "fit_issue_07_2026-12-28_hold_strong_03_push_up_hold.jpg",
+        "fit_issue_07_2026-12-28_hold_strong_04_glute_bridge.jpg",
+        "fit_issue_07_2026-12-28_hold_strong_05_wall_sit.jpg",
+        "fit_issue_07_2026-12-28_hold_strong_06_calf_hold.jpg"
+      ],
+      "enabled": true
+    }
+  ]
+}
