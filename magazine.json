@@ -30,6 +30,22 @@
         "fit_issue_07_2026-12-28_hold_strong_06_calf_hold.jpg"
       ],
       "enabled": true
+    },
+    {
+      "issue": 8,
+      "date": "2026-12-31",
+      "title": "NEW YEAR, NEW BODY: Kettlebells for the Win",
+      "cover": "fit_issue_08_2026-12-31_new_year_new_body_00_cover_revised.jpg",
+      "pages": [
+        "fit_issue_08_2026-12-31_new_year_new_body_01_advice_from_a_goat.jpg",
+        "fit_issue_08_2026-12-31_new_year_new_body_02_functional_fitness.jpg",
+        "fit_issue_08_2026-12-31_new_year_new_body_03_kettlebells_for_the_win.jpg",
+        "fit_issue_08_2026-12-31_new_year_new_body_04_rows_and_cleans.jpg",
+        "fit_issue_08_2026-12-31_new_year_new_body_05_swings_and_squats.jpg",
+        "fit_issue_08_2026-12-31_new_year_new_body_06_curls_and_extensions.jpg",
+        "fit_issue_08_2026-12-31_new_year_new_body_07_pullovers_and_halos.jpg"
+      ],
+      "enabled": true
     }
   ]
 }
