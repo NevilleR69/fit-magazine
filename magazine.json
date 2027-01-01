@@ -45,6 +45,23 @@
         "fit_issue_08_2026-12-31_new_year_new_body_06_curls_and_extensions.jpg",
         "fit_issue_08_2026-12-31_new_year_new_body_07_pullovers_and_halos.jpg"
       ],
+      "enabled": false
+    },
+    {
+      "issue": 9,
+      "date": "2027-01-01",
+      "title": "What Supplement Packs the Best Punch for Your Money?",
+      "cover": "fit_issue_09_2027-01-01_best_punch_r2_00_cover_secret.jpg",
+      "pages": [
+        "fit_issue_09_2027-01-01_best_punch_r2_01_mass_builder.jpg",
+        "fit_issue_09_2027-01-01_best_punch_r2_02_whey_protein.jpg",
+        "fit_issue_09_2027-01-01_best_punch_r2_03_carbohydrates.jpg",
+        "fit_issue_09_2027-01-01_best_punch_r2_04_amino_acids.jpg",
+        "fit_issue_09_2027-01-01_best_punch_r2_05_creatine.jpg",
+        "fit_issue_09_2027-01-01_best_punch_r2_06_essential_vitamins.jpg",
+        "fit_issue_09_2027-01-01_best_punch_r2_07_vitamins_when_to_use.jpg",
+        "fit_issue_09_2027-01-01_best_punch_r2_08_value_scorecard.jpg"
+      ],
       "enabled": true
     }
   ]
